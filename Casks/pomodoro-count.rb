@@ -1,9 +1,9 @@
-# Template for the Homebrew cask. The release workflow substitutes 1.3.0
-# and 3756f38576c58c295e2b51d6b73822929df3b160593356257475f69a4527e31e and pushes the result to markgustetic/homebrew-tap as
+# Template for the Homebrew cask. The release workflow substitutes 1.4.0
+# and 96a60862fb0709c2b98fe1c6f75613e42acee690d85629205d6e6860afaa5ab1 and pushes the result to markgustetic/homebrew-tap as
 # Casks/pomodoro-count.rb. Don't edit the copy in the tap by hand — edit this.
 cask "pomodoro-count" do
-  version "1.3.0"
-  sha256 "3756f38576c58c295e2b51d6b73822929df3b160593356257475f69a4527e31e"
+  version "1.4.0"
+  sha256 "96a60862fb0709c2b98fe1c6f75613e42acee690d85629205d6e6860afaa5ab1"
 
   url "https://github.com/markgustetic/pomodoro-count/releases/download/v#{version}/PomodoroCount-#{version}.zip"
   name "Pomodoro Count"
@@ -31,16 +31,10 @@ cask "pomodoro-count" do
     "~/Library/Application Support/PomodoroCount",
   ]
 
+  # Releases are signed with a Developer ID and notarized, so there is no
+  # quarantine workaround to document here any more. What is left is the thing
+  # people genuinely miss: a menu-bar-only app looks like it didn't launch.
   caveats <<~EOS
-    Pomodoro Count is not signed with an Apple Developer ID, so macOS quarantines
-    it and refuses the first launch. Clear the quarantine flag once:
-
-      xattr -dr com.apple.quarantine "/Applications/Pomodoro Count.app"
-
-    Or install without quarantine in the first place:
-
-      brew install --cask --no-quarantine markgustetic/tap/pomodoro-count
-
     The app lives in the menu bar and has no Dock icon — look top-right after
     launching it.
   EOS
