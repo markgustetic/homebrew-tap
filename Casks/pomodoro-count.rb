@@ -1,9 +1,9 @@
-# Template for the Homebrew cask. The release workflow substitutes 1.5.0
-# and 3d8fa092b4642b72914f1fdb0a9aa9dc440995bc01335f10f3ea2840925eeb01 and pushes the result to markgustetic/homebrew-tap as
+# Template for the Homebrew cask. The release workflow substitutes 1.6.0
+# and 2484283b00b36f1d2cec825a84043e801f98fc55d1bfabeca69f8618a6125154 and pushes the result to markgustetic/homebrew-tap as
 # Casks/pomodoro-count.rb. Don't edit the copy in the tap by hand — edit this.
 cask "pomodoro-count" do
-  version "1.5.0"
-  sha256 "3d8fa092b4642b72914f1fdb0a9aa9dc440995bc01335f10f3ea2840925eeb01"
+  version "1.6.0"
+  sha256 "2484283b00b36f1d2cec825a84043e801f98fc55d1bfabeca69f8618a6125154"
 
   url "https://github.com/markgustetic/pomodoro-count/releases/download/v#{version}/PomodoroCount-#{version}.zip"
   name "Pomodoro Count"
